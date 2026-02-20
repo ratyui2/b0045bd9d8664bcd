@@ -1,0 +1,8 @@
+Video URL:
+https://ratyui2.github.io/player/?list=https://raw.githubusercontent.com/ratyui2/b0045bd9d8664bcd/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://ratyui2.github.io/player/?list=https://raw.githubusercontent.com/ratyui2/b0045bd9d8664bcd/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English): https://user-images.lasyhost.tech/subtitles/0cba3c34bb1536e6ab56888cbc3a8d4f.srt
